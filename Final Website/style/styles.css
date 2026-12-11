@@ -203,3 +203,22 @@ th {
     border: 3px solid #280137);
     box-sizing: border-box;
 }
+.image-grid {
+  display: grid;
+  /* Creates 3 columns, each sized to the exact width of its image */
+  grid-template-columns: repeat(3, max-content); 
+  /* Optional: space between images */
+  gap: 16px; 
+  /* Prevents grid items from stretching to fill cells */
+  align-items: start;
+  justify-items: start;
+}
+
+.image-grid img {
+  /* Ensures the browser uses the image's natural size */
+  width: auto;
+  height: 700px;
+  /* Removes extra bottom whitespace common with inline images */
+  display: block; 
+}
+
